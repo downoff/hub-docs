@@ -32,7 +32,7 @@ hf models ls --warm --pipeline-tag text-classification --sort trending_score
 
 <InferenceSnippet
     pipeline=text-classification
-    providersMapping={ {"hf-inference":{"modelId":"meta-llama/Llama-Prompt-Guard-2-86M","providerModelId":"meta-llama/Llama-Prompt-Guard-2-86M"}} }
+    providersMapping={ {"hf-inference":{"modelId":"rayline-ai/ARC-1.0","providerModelId":"rayline-ai/ARC-1.0"}} }
 />
 
 
